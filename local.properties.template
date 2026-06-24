@@ -1,0 +1,7 @@
+# Rename this file to local.properties and fill in your values.
+# local.properties is NOT committed to git — keep it private.
+
+# Android SDK path (Android Studio sets this automatically)
+sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+
+# No API keys needed — the app uses OpenStreetMap (free, no key) for the map view.

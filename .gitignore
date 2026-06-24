@@ -1,0 +1,45 @@
+# =========================
+#  Gradle / build artifacts
+# =========================
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Keep the Gradle wrapper jar committed (needed by CI) — do NOT ignore it.
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+#  Secrets / local config
+# =========================
+# Contains sdk.dir (local machine path) and any API keys — never commit.
+local.properties
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.p12
+*.pem
+google-services.json
+secrets.properties
+
+# =========================
+#  IDE / OS
+# =========================
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# =========================
+#  Tooling / Misc
+# =========================
+.kotlin/
+.claude/

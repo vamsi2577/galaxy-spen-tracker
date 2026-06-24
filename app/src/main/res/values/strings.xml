@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S Pen Guard</string>
+    <string name="notification_channel_service">S Pen Status</string>
+    <string name="notification_channel_alert">S Pen Distance Alert</string>
+    <string name="pen_secure">S Pen is secure</string>
+    <string name="pen_removed">S Pen removed</string>
+    <string name="action_i_have_it">I have it</string>
+    <string name="action_navigate">Navigate</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="approximate_location">Approximate location</string>
+</resources>
